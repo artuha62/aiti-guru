@@ -1,0 +1,47 @@
+:root {
+  --color-bg: #f9f9f9;
+  --color-bg-subtle: #f6f6f6;
+  --color-surface: #ffffff;
+  --color-accent: #242edb;
+  --color-accent-secondary: #367aff;
+  --color-accent-tertiary: #3c538e;
+  --color-error: #ff3739;
+
+  /*Text*/
+  --color-text-primary: #232323;
+  --color-text-secondary: #6c6c6c;
+  --color-text-tertiary: #9c9c9c;
+  --color-text-light: #e0e0e0;
+
+  /*Border*/
+  --color-border-default: #ededed;
+  --color-border-subtle: #ececeb;
+
+  /*Icons*/
+  --color-icons-default: #c9c9c9;
+
+  /*UI elements*/
+  --color-text-on-accent: #ebf3ea;
+  --color-text-dark: #333333;
+  --color-text-content: #161919;
+  --color-table-header: #b2b3b9;
+  --color-bg-input: #f3f3f3;
+  --color-image-placeholder: #c4c4c4;
+  --color-error-bg: #ffebee;
+  --color-rating-low: #f11010;
+
+  --color-card-gradient: linear-gradient(
+    180deg,
+    rgba(35, 35, 35, 0.03) 0%,
+    rgba(35, 35, 35, 0) 50%
+  );
+  --color-logo-gradient:
+    var(--color-surface),
+    linear-gradient(
+      360deg,
+      rgba(35, 35, 35, 0) 50%,
+      rgba(35, 35, 35, 0.06) 100%
+    );
+
+  --transition-duration: 0.2s;
+}

@@ -1,0 +1,19 @@
+.page {
+  min-height: 100vh;
+  background-color: var(--color-bg);
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  @include flex-center;
+
+  flex-direction: column;
+  row-gap: 30px;
+  width: 100%;
+  max-width: 1920px;
+}
+
+.title {
+  font-weight: 600;
+}

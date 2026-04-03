@@ -1,0 +1,6 @@
+.page {
+  @include flex-center;
+
+  min-height: 100dvh;
+  background-color: var(--color-bg);
+}

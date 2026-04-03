@@ -1,0 +1,30 @@
+.form {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+  width: 100%;
+}
+
+.inputsGroup {
+  display: flex;
+  flex-direction: column;
+  row-gap: 16px;
+}
+
+.actionsGroup {
+  display: flex;
+  flex-direction: column;
+  row-gap: 16px;
+  width: 100%;
+}
+
+.serverError {
+  position: absolute;
+  top: -24px;
+  left: 0;
+  right: 0;
+  font-size: 14px;
+  color: var(--color-error);
+  text-align: center;
+}

@@ -1,0 +1,12 @@
+.errorState {
+  @include flex-center;
+
+  min-height: 680px;
+  flex-direction: column;
+  row-gap: 20px;
+  background-color: var(--color-surface);
+}
+
+.errorMessage {
+  font-size: 24px;
+}

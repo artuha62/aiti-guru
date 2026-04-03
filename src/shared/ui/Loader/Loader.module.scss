@@ -1,0 +1,7 @@
+.loader {
+  @include flex-center;
+
+  font-size: 20px;
+  min-height: 680px;
+  background-color: var(--color-surface);
+}

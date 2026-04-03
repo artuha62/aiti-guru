@@ -1,0 +1,94 @@
+.tableWrapper {
+  width: 100%;
+  min-height: 680px;
+}
+
+.headerRow {
+  height: 73px;
+
+  th {
+    font-family: 'Cairo', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--color-table-header);
+    white-space: nowrap;
+    vertical-align: middle;
+
+    &:first-child {
+      text-align: left;
+    }
+  }
+}
+
+.nameCell {
+  padding-left: 18px;
+  width: 278px;
+}
+
+.nameWrapper {
+  display: flex;
+  align-items: center;
+
+  column-gap: 18px;
+}
+
+.sortableCell {
+  cursor: pointer;
+  user-select: none;
+  width: 125px;
+  min-width: 125px;
+  transition: color 0.2s;
+
+  &:hover {
+    color: var(--color-text-dark);
+  }
+}
+
+.headerContent {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.sortIcon {
+  display: inline-flex;
+  transform: rotate(-90deg);
+  transition: transform 0.2s;
+
+  svg {
+    @include square(12px);
+  }
+
+  &.desc {
+    transform: rotate(90deg);
+  }
+}
+
+.actionsCell {
+  width: 133px;
+  min-width: 133px;
+  vertical-align: middle;
+}
+
+.fetching {
+  opacity: 0.4;
+  pointer-events: none;
+  transition-duration: var(--transition-duration);
+}
+
+.empty {
+  text-align: center;
+  padding: 80px 0;
+  font-family: 'Cairo', sans-serif;
+  font-size: 18px;
+  height: 568px;
+  color: var(--color-text-tertiary);
+}
+
+.checkbox {
+  @include square(22px);
+
+  border: 1px solid var(--color-table-header);
+  border-radius: 4px;
+  background-color: var(--color-surface);
+}

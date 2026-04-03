@@ -1,0 +1,85 @@
+.checkboxWrapper {
+  display: flex;
+  align-items: center;
+  column-gap: 10px;
+  cursor: pointer;
+}
+
+.checkboxWrapper:hover .square {
+  color: var(--color-text-tertiary);
+}
+
+.checkbox {
+  @include square(1px);
+
+  position: absolute;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+  opacity: 0;
+  left: 0;
+  top: 0;
+}
+
+.checkboxWrapper:has(.checkbox:focus-visible) .square {
+  outline: 2px solid black;
+  border-radius: 4px;
+}
+
+.checkboxIcon {
+  position: relative;
+  display: flex;
+
+  &::after {
+    content: '✓';
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 12px;
+    opacity: 0;
+  }
+}
+
+.checkboxWrapper:has(.checkbox:checked) .checkboxIcon::after {
+  opacity: 1;
+}
+
+.checkboxWrapper:has(.checkbox:checked) .square {
+  color: var(--color-accent);
+  fill: var(--color-accent);
+}
+
+.square {
+  color: var(--color-icons-default);
+  transition-duration: 0.3s;
+}
+
+.label {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--color-text-tertiary);
+  user-select: none;
+}
+
+.secondary {
+  @include square(22px);
+
+  border: 1px solid var(--color-table-header);
+  border-radius: 4px;
+  background-color: var(--color-surface);
+
+  &::after {
+    display: none;
+  }
+}
+
+.checkboxWrapper:has(.checkbox:checked) .secondary {
+  background-color: var(--color-accent-tertiary);
+}
